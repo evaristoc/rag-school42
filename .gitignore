@@ -1,0 +1,82 @@
+#############
+# common files
+#############
+# secrets #
+.env
+.env.production
+.env.development
+.env.test
+*.private_key
+id_rsa
+id_ed25519
+
+build/*
+dist/*
+
+.github/*
+
+# vscode #
+.vscode/*
+
+#############
+# when using VM
+#############
+.vagrant/*
+Vagrantfile
+ubuntu-*.log
+
+############
+# python related
+############
+.venv/*
+__pycache__
+.mypy_cache
+
+# log files #
+*.egg-info/
+*.lock
+
+############
+# python project related
+############
+llm/vllm-0.10.1
+moulinette-*
+
+############
+# project related
+############
+llm/
+datasets_public/
+data/*
+
+############
+# project related
+############
+llm/
+
+###########
+# C related
+###########
+*.o
+*.out
+
+############
+# javascript related
+############
+node_modules/*
+
+############
+# pi related
+############
+
+.pi
+
+###########
+# other folders
+###########
+references/*
+testing/*
+Modelfile
+
+
+

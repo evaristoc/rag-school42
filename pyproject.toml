@@ -1,0 +1,38 @@
+[project]
+name = "rag"
+version = "0.1.0"
+description = "Hybrid RAG implementation with ChromaDB, BM25S, and DSPy for School 42"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "ecarabal", email = "ecarabal@codam.nl" }
+]
+dependencies = [
+    "ollama",
+    "bm25s>=0.2.0",
+    "dspy-ai>=2.5.0",
+    "pydantic>=2.0.0",
+    "tqdm>=4.64.1",
+    "fire>=0.6.0",
+    "python-dotenv>=1.2.2",
+    "langchain-text-splitters>=1.1.2",
+    "sentence-transformers>=6.0.1",
+    "rich>=13.0.0",
+    "types-tqdm>=4.70.0.20260906",
+    "fastapi",
+    "uvicorn"
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+    "flake8>=7.0.0",
+    "isort>=5.13.0",
+    "mypy>=1.9.0",
+    "uv",
+]
+
+
+[build-system]
+requires = ["setuptools>=61.0.0"]
+build-backend = "setuptools.build_meta"
