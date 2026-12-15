@@ -233,7 +233,7 @@ The ingestion pipeline applies domain-specific chunking strategies to accommodat
 
 Chunking is implemented through **LangChain's recursive character-based splitting capabilities** using language-specific separators to preserve meaningful document boundaries. The LangChain splitters where also configured not to exceed a max chunk size.
 
-> There is an optional script with custom chunking on the same folder that can not be accessed without a small change in the code, and that was used for comparative analysis
+> NOTE: There is an optional script with custom chunking on the same folder that can not be accessed without a small change in the code, and that was used for comparative analysis
 
 The choice of the recursive character-based splitting was precisely selected due to the imposition of an configurable max chunk size as hard interface contract, with a limit of 2000, but there were no clear clues of if that referred to _tokens_ or _characters_, the only clue being the suggested boundaries we should consider (`start_character_index` and `end_character_index`). So in this project, chunk size was assumed as **based on number of characters**. Because of that, the most suitable splitting techinque was found to be the recursive character-based one.
 
